@@ -2,14 +2,14 @@ Original source file,Website title,Category,Image ID
 01_Portraits/DSCF2121.JPG,A Breath Beneath the Branches,Portraits,DSCF2121
 01_Portraits/FAV_64b6fd304t2406f0271e32f085503467.JPG,Where the Trees Keep the Sun,Portraits,sunlit-trees
 02_Pets/FAV_DSCF2080.JPG,A Small Shadow in the Green,Pets,DSCF2080
-03_Events/BTS/FAV_DSCF1163.JPG,A Quiet Interval of Light,Events,DSCF1163
+03_Events/BTS/FAV_DSCF1163.JPG,A Quiet Interval of Light,BTS,DSCF1163
 01_Portraits/R0008147.JPG,What the Tide Leaves Soft,Portraits,R0008147
 01_Portraits/graduation/graduation.png,A New Chapter in the Sun,Portraits,graduation-garden
 02_Pets/DSCF1578.JPG,A Pause Above the Weathered Wood,Pets,DSCF1578
 01_Portraits/DSCF0550 2.JPG.jpg,An Open Sky Within,Portraits,DSCF0550
 01_Portraits/DSCF0219.JPG,Leaves Holding a Secret,Portraits,DSCF0219
 01_Portraits/FAV_DSCF2319.JPG,Gathering Light,Portraits,DSCF2319
-03_Events/BTS/DSCF1419.JPG,Through a Door of Light,Events,DSCF1419
+03_Events/BTS/DSCF1419.JPG,Through a Door of Light,BTS,DSCF1419
 02_Pets/DSCF2048.JPG,Resting in the Same Warmth,Pets,DSCF2048
 01_Portraits/DSCF2212.JPG,Room for a Little Play,Portraits,DSCF2212
 01_Portraits/couple/FAV_R0001868.JPG,A Tide Shared Between Two,Portraits,R0001868
@@ -22,16 +22,16 @@ Original source file,Website title,Category,Image ID
 01_Portraits/FAV_R0008105.JPG,Held by the Old Tree,Portraits,R0008105
 04_Brand_and_Lifestyle/FAV_DSCF1667.JPG,Lanterns Against the Daylight,Brand & Lifestyle,DSCF1667
 01_Portraits/FAV_R0001163.JPG,Leaning into Blue,Portraits,R0001163
-03_Events/BTS/FAV_DSCF1395.JPG,Light Before the Next Scene,Events,DSCF1395
+03_Events/BTS/FAV_DSCF1395.JPG,Light Before the Next Scene,BTS,DSCF1395
 01_Portraits/FAV_DSCF0231.JPG,Running with the Green,Portraits,photo-9c2f701d9d
 02_Pets/DSCF1756.JPG,Two Sides of the Same Light,Pets,DSCF1756
 02_Pets/DSCF9831.JPG,The Warmth Waiting Beside You,Pets,photo-f31a7d4c2c
 02_Pets/FAV_DSCF1579.JPG,Sunlight on Small Footsteps,Pets,DSCF1579
-03_Events/BTS/DSCF1156.JPG,The Light Before the Story,Events,DSCF1156
+03_Events/BTS/DSCF1156.JPG,The Light Before the Story,BTS,DSCF1156
 01_Portraits/graduation/graduation 3.png,At the Edge of What Comes Next,Portraits,graduation-next-chapter
 04_Brand_and_Lifestyle/4.JPG,An Offering of Warmth,Brand & Lifestyle,mezze-service
 01_Portraits/DSCF0592.JPG,Listening to the Water,Portraits,DSCF0592
-03_Events/BTS/DSCF1472.JPG,One Flame in the Darkness,Events,DSCF1472
+03_Events/BTS/DSCF1472.JPG,One Flame in the Darkness,BTS,DSCF1472
 02_Pets/FAV_DSCF2093.JPG,A Pocket of Borrowed Sunshine,Pets,DSCF2093
 02_Pets/DSCF9741.JPG,Two Little Pools of Sky,Pets,DSCF9741
 02_Pets/DSCF0799.JPG,A Gentle Meeting of Worlds,Pets,DSCF0799
@@ -45,8 +45,8 @@ Original source file,Website title,Category,Image ID
 01_Portraits/R0002373.JPG,A Ribbon of Open Air,Portraits,R0002373
 02_Pets/DSCF2061.JPG,The Quiet We Share,Pets,DSCF2061
 02_Pets/DSCF0823.JPG,The Small Joy of Reaching,Pets,DSCF0823
-03_Events/BTS/DSCF1440.JPG,The Shade Behind the Scene,Events,DSCF1440
-03_Events/BTS/DSCF1418.JPG,A Thread Behind the Frame,Events,DSCF1418
+03_Events/BTS/DSCF1440.JPG,The Shade Behind the Scene,BTS,DSCF1440
+03_Events/BTS/DSCF1418.JPG,A Thread Behind the Frame,BTS,DSCF1418
 04_Brand_and_Lifestyle/19.jpg,A Table in the Afternoon,Brand & Lifestyle,mezze-table
 02_Pets/FAV_DSCF0744.JPG,Where the Garden Opens,Pets,DSCF0744
 04_Brand_and_Lifestyle/DSCF1655.JPG,Where the Window Gathers Gold,Brand & Lifestyle,DSCF1655
@@ -79,8 +79,8 @@ Original source file,Website title,Category,Image ID
 02_Pets/R0006937.JPG,A Heartbeat in the Grass,Pets,R0006937
 02_Pets/IMG_9918.JPG,Two Hearts at the Horizon,Pets,photo-363b5e7e34
 02_Pets/R0008203.JPG,A Little Wonder in the Field,Pets,photo-6b73362033
-03_Events/BTS/DSCF11651.JPG,The Pause Between Scenes,Events,photo-7e95b52057
-03_Events/BTS/DSCF1479.JPG,A Quiet Flame in the Frame,Events,photo-cdbfd10ade
+03_Events/BTS/DSCF11651.JPG,The Pause Between Scenes,BTS,photo-7e95b52057
+03_Events/BTS/DSCF1479.JPG,A Quiet Flame in the Frame,BTS,photo-cdbfd10ade
 01_Portraits/DSCF0339.JPG,Through a Veil of Spring,Portraits,DSCF0339
 01_Portraits/R0008975.JPG,A Pocket of Green,Portraits,R0008975
 02_Pets/DSCF0396.JPG,Soft Shapes in the Field,Pets,DSCF0396
@@ -113,3 +113,9 @@ Original source file,Website title,Category,Image ID
 01_Portraits/DSCF2827-cinema.jpg,A Little Hideaway,Portraits,DSCF2827-cinema
 01_Portraits/DSCF2941.JPG,Held in a Heart,Portraits,DSCF2941
 01_Portraits/DSCF2904-4x5.jpg,A Picnic in the Shade,Portraits,DSCF2904-4x5
+03_Events/The Lake House/DSCF3069.jpg,Small Beginnings,Events,DSCF3069
+03_Events/The Lake House/DSCF3079.jpg,Gathered in the Garden,Events,DSCF3079
+03_Events/The Lake House/DSCF3130.JPG,Through the Garden Glass,Events,DSCF3130
+03_Events/The Lake House/DSCF3260.JPG,A Little Earth in Our Hands,Events,DSCF3260
+03_Events/The Lake House/DSCF3264.JPG,Learning in the Open,Events,DSCF3264
+03_Events/The Lake House/DSCF3267.JPG,Room to Grow Together,Events,DSCF3267
