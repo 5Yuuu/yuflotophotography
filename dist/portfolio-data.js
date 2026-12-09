@@ -1525,7 +1525,7 @@ const portfolioPhotos = [
   {
     "id": "DSCF4538",
     "category": "Portraits",
-    "title": "The Lake House Arts Teams",
+    "title": "The Lake House Arts Team",
     "group": "portrait",
     "collectionGroup": "portraits-under-the-branches",
     "alt": "A man in a blue shirt seated beside green foliage",
@@ -1537,7 +1537,7 @@ const portfolioPhotos = [
   {
     "id": "DSCF4556",
     "category": "Portraits",
-    "title": "The Lake House Arts Teams",
+    "title": "The Lake House Arts Team",
     "group": "portrait",
     "collectionGroup": "portraits-under-the-branches",
     "alt": "A person in a black sweater sitting outdoors beside a garden",
@@ -1549,7 +1549,7 @@ const portfolioPhotos = [
   {
     "id": "DSCF4565",
     "category": "Portraits",
-    "title": "The Lake House Arts Teams",
+    "title": "The Lake House Arts Team",
     "group": "portrait",
     "collectionGroup": "portraits-under-the-branches",
     "alt": "A woman with green hair standing in soft window light",
@@ -1561,7 +1561,7 @@ const portfolioPhotos = [
   {
     "id": "DSCF4579",
     "category": "Portraits",
-    "title": "The Lake House Arts Teams",
+    "title": "The Lake House Arts Team",
     "group": "portrait",
     "collectionGroup": "portraits-under-the-branches",
     "alt": "A group standing together beneath the spreading branches of a tree",
@@ -1573,7 +1573,7 @@ const portfolioPhotos = [
   {
     "id": "DSCF4583",
     "category": "Portraits",
-    "title": "The Lake House Arts Teams",
+    "title": "The Lake House Arts Team",
     "group": "portrait",
     "collectionGroup": "portraits-under-the-branches",
     "alt": "A man wearing a cap smiling beneath a leafy tree",
